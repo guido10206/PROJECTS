@@ -3,13 +3,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from nba_api.stats.endpoints import commonplayerinfo, playergamelog
 from nba_api.stats.static import players
-from nba_api.stats.library.http import NBAStatsHTTP
 
-NBAStatsHTTP.headers = {
-    "User-Agent": st.secrets["NBA_HEADERS"]["USER_AGENT"],
-    "Referer": st.secrets["NBA_HEADERS"]["REFERER"],
-    "Accept": "application/json, text/plain, */*",
-}
 
 # configuracion
 st.set_page_config(page_title="NBA Dashboard", layout="wide")
